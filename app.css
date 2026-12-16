@@ -291,3 +291,9 @@ html.dark .msg.me{background:#4B4FB0}
 .ib.mzb{background:linear-gradient(135deg,#C6A35A,#9C7B36);color:#fff;font-weight:700;font-size:16px;border:0}
 .chero .tt{display:flex;align-items:center;justify-content:space-between}
 .mzc{background:linear-gradient(135deg,#C6A35A,#9C7B36);color:#fff;border:0;border-radius:16px;padding:6px 12px;font:inherit;font-size:13px;font-weight:600}
+
+/* plain white sign-in */
+.login,html.dark .login{background:#fff;color:#1E2420}
+.login img,html.dark .login img{filter:none;width:220px;margin-bottom:40px}
+.login .ms{border:1px solid #D0D4D1;max-width:340px;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+.login .lerr{color:#B42318;background:#FEF3F2}

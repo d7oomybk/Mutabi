@@ -1,7 +1,7 @@
 // Keeps the app's own files for opening without a connection. Office data is never cached here
 // (it stays in the phone's IndexedDB, inside the app), and Microsoft calls always go to the network.
-const V = 'mutabi-1.0.1';
-const FILES = ['./', 'index.html', 'app.js?v=1.0.1', 'app.css?v=1.0.1', 'manifest.webmanifest', 'icons/icon180.png', 'icons/icon192.png', 'icons/logo-gold.png', 'icons/icon128.png'];
+const V = 'mutabi-1.0.2';
+const FILES = ['./', 'index.html', 'app.js?v=1.0.2', 'app.css?v=1.0.2', 'manifest.webmanifest', 'icons/icon180.png', 'icons/icon192.png', 'icons/logo-gold.png', 'icons/icon128.png'];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(V).then((c) => c.addAll(FILES)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', (e) => { e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== V).map((k) => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener('fetch', (e) => {
